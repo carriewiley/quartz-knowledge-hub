@@ -1,0 +1,1 @@
+This is going to be a fun way to create my digital garden wtih Obsidian and Quartz.

@@ -12,3 +12,18 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# Local and private content
+/content/private/
+/content/.obsidian/
+
+# Local configuration backups
+/quartz.config.backup.yaml
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS system files
+.DS_Store

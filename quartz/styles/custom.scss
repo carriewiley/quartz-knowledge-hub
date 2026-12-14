@@ -1,3 +1,226 @@
+
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+/* ==========================================
+   KNOWLEDGE LIBRARY
+   Custom Quartz Design System
+   ========================================== */
+
+
+/* 01. GLOBAL TYPOGRAPHY */
+
+body {
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+p {
+  line-height: 1.7;
+}
+
+
+/* 02. WEBSITE TITLE */
+
+.page-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+
+.page-title a {
+  color: var(--secondary);
+}
+
+
+/* 03. SIDEBAR NAVIGATION */
+
+.sidebar.left {
+  gap: 1.25rem;
+}
+
+.explorer {
+  font-size: 0.9rem;
+}
+
+.explorer h2 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.explorer-content ul li {
+  margin: 0.3rem 0;
+  line-height: 1.5;
+}
+
+.explorer-content ul li a,
+.folder-title {
+  font-weight: 500;
+}
+
+.folder-title {
+  font-size: 0.9rem;
+}
+
+
+/* 04. INTERNAL LINKS */
+
+a.internal {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-weight: 500;
+}
+
+article a.internal:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+
+/* 05. ARTICLE FORMATTING */
+
+.article-title {
+  font-size: 2rem;
+  letter-spacing: -0.035em;
+  margin-bottom: 1rem;
+}
+
+article {
+  line-height: 1.7;
+}
+
+article p {
+  margin: 0.8rem 0 1.2rem;
+}
+
+article hr {
+  border: 0;
+  border-top: 1px solid var(--lightgray);
+  margin: 2rem 0;
+}
+
+
+/* 06. HOMEPAGE NAVIGATION CARDS */
+
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.library-card {
+  display: block;
+  box-sizing: border-box;
+  padding: 1.25rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  background: var(--light);
+  color: var(--darkgray);
+  text-decoration: none;
+  transition:
+    border-color 150ms ease,
+    background-color 150ms ease,
+    transform 150ms ease;
+}
+
+.library-card:hover {
+  border-color: var(--secondary);
+  background-color: var(--highlight);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.library-card-title {
+  display: block;
+  color: var(--secondary);
+  font-size: 1rem;
+  font-weight: 650;
+  margin-bottom: 0.5rem;
+}
+
+.library-card-description {
+  display: block;
+  color: var(--darkgray);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.library-card-arrow {
+  display: block;
+  color: var(--secondary);
+  font-size: 0.8rem;
+  margin-top: 1rem;
+}
+
+
+/* 07. RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+  .library-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .article-title {
+    font-size: 1.7rem;
+  }
+}
+/* ==========================================
+   08. ADVANCED SIDEBAR STYLING
+   ========================================== */
+
+   .sidebar.left {
+    font-size: 0.875rem;
+  }
+  
+  .explorer-content {
+    margin-top: 0.5rem;
+  }
+  
+  .explorer-content a {
+    transition: color 150ms ease;
+  }
+  
+  .explorer-content a:hover {
+    color: var(--secondary);
+  }
+  
+  .explorer-content a.active {
+    color: var(--secondary);
+    background-color: var(--highlight);
+    border-radius: 4px;
+    font-weight: 600;
+  }
+  
+  .folder-title {
+    font-weight: 500;
+  }
+  
+  @media (min-width: 1200px) {
+    .sidebar.left {
+      border-right: 1px solid var(--lightgray);
+      padding-right: 1.5rem;
+    }
+  }
