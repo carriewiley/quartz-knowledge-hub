@@ -224,3 +224,511 @@ article hr {
       padding-right: 1.5rem;
     }
   }
+
+  /* ==========================================
+   09. EDUCATIONAL CALLOUTS
+   ========================================== */
+
+.callout {
+    border-radius: 6px;
+    border-width: 0 0 0 3px;
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0;
+    box-shadow: none;
+  }
+  
+  .callout-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+  
+  .callout-content {
+    font-size: 0.9rem;
+    line-height: 1.65;
+  }
+  
+  .callout-content p {
+    margin: 0.5rem 0;
+  }
+
+  /* ==========================================
+   10. ARTICLE NAVIGATION
+   ========================================== */
+
+.breadcrumb-container {
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .breadcrumb-container a {
+    font-weight: 400;
+    color: var(--gray);
+  }
+  
+  .toc {
+    font-size: 0.85rem;
+  }
+  
+  .toc a {
+    font-weight: 400;
+  }
+  
+  .toc a:hover {
+    color: var(--secondary);
+  }
+  
+  article h2 {
+    margin-top: 2.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--lightgray);
+  }
+  
+  article table {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+  
+  article th,
+  article td {
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--lightgray);
+  }
+  
+  article th {
+    text-align: left;
+    background: var(--highlight);
+  }
+
+  /* ==========================================
+   11. MEDIA CAROUSEL
+   ========================================== */
+
+.media-section {
+    margin: 3rem 0;
+    padding: 2rem 0;
+    border-top: 1px solid var(--gray);
+  }
+  
+  .media-section-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .media-section-number {
+    background: var(--highlight);
+    color: var(--secondary);
+    border: 1px solid var(--secondary);
+    padding: 0.25rem 0.6rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+  }
+  
+  .media-section-header h2 {
+    margin: 0;
+    padding: 0;
+    border: none;
+    font-size: 1.6rem;
+  }
+  
+  .media-carousel {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 1rem 0;
+    scrollbar-width: thin;
+    scrollbar-color: var(--gray) transparent;
+  }
+  
+  .media-card {
+    flex: 0 0 210px;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+  
+  .media-card-link {
+    display: block;
+    color: var(--dark);
+    text-decoration: none;
+  }
+  
+  .media-thumbnail {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: var(--lightgray);
+    border: 1px solid var(--lightgray);
+  }
+  
+  .media-thumbnail img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 0;
+    transition: transform 200ms ease;
+  }
+  
+  .media-card:hover img {
+    transform: scale(1.04);
+  }
+  
+  .media-level {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 8px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border: 1px solid currentColor;
+  }
+  
+  .media-level.beginner {
+    background: #d5f5e9;
+    color: #025d68;
+  }
+  
+  .media-level.intermediate {
+    background: #f5e2d8;
+    color: #74452e;
+  }
+  
+  .media-level.advanced {
+    background: #292929;
+    color: #ffffff;
+  }
+  
+  .media-card-title {
+    display: block;
+    font-size: 1rem;
+    font-weight: 650;
+    line-height: 1.35;
+    margin-top: 0.6rem;
+    color: var(--dark);
+  }
+  
+  .media-card-meta {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--gray);
+    margin-top: 0.3rem;
+  }
+  
+  .media-card-link:hover .media-card-title {
+    color: var(--secondary);
+  }
+  
+  @media (max-width: 800px) {
+    .media-card {
+      flex-basis: 165px;
+    }
+  
+    .media-carousel {
+      gap: 0.75rem;
+    }
+  }
+
+  /* ==========================================
+   12. VIDEO COLLECTIONS
+   ========================================== */
+
+.video-collection {
+  margin: 1.5rem 0 2rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.video-slider {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 1rem;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  padding: 0.25rem 0 1rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gray) transparent;
+}
+
+.video-slider > .video-thumbnail-card {
+  flex: 0 0 200px;
+  width: 200px;
+  min-width: 200px;
+  box-sizing: border-box;
+} 
+
+.video-card {
+  min-width: 0;
+  overflow: hidden;
+  scroll-snap-align: start;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  background: var(--light);
+  transition: border-color 150ms ease;
+}
+
+.video-card:hover {
+  border-color: var(--secondary);
+}
+
+.video-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--lightgray);
+}
+
+.video-frame.vertical {
+  aspect-ratio: 9 / 16;
+}
+
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  margin: 0;
+}
+
+.video-card-content {
+  padding: 0.85rem;
+}
+
+.video-platform {
+  display: block;
+  color: var(--secondary);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+.video-card-title {
+  display: block;
+  color: var(--dark);
+  font-size: 0.95rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.video-card-description {
+  display: block;
+  color: var(--gray);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  margin-top: 0.4rem;
+}
+
+@media (max-width: 800px) {
+  .video-slider {
+    gap: 0.75rem;
+  }
+
+  .video-slider > .video-thumbnail-card {
+    flex: 0 0 min(70%, 200px);
+    width: min(70%, 200px);
+    min-width: 0;
+  }
+}
+
+/* ==========================================
+   13. VIDEO THUMBNAIL CARDS
+   ========================================== */
+
+   .video-thumbnail-card {
+    display: block;
+    min-width: 0;
+    text-decoration: none !important;
+    color: var(--dark);
+    scroll-snap-align: start;
+    padding: 0 6px 6px 0;
+  }
+  
+  .video-thumbnail-frame {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    background: #111;
+    border: 3px solid #111;
+    transition: box-shadow 180ms ease;
+  }
+  
+  .video-thumbnail-frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    margin: 0;
+    border-radius: 0;
+  }
+  
+  .video-thumbnail-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 2px 6px;
+    background: #ECFDF5;
+    color: #111;
+    border: 1px solid #111;
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    z-index: 2;
+  }
+  
+  .video-thumbnail-cta {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 7px 12px;
+    background: #fff;
+    color: #111;
+    border: 2px solid #111;
+    box-shadow: 3px 3px 0 #025D68;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: background 180ms ease,
+                color 180ms ease;
+  }
+  
+  .video-thumbnail-title {
+    display: block;
+    margin-top: 0.5rem;
+    color: var(--dark);
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.3;
+    transition: color 180ms ease;
+  }
+  
+  .video-thumbnail-meta {
+    display: block;
+    margin-top: 0.25rem;
+    color: var(--gray);
+    font-size: 0.75rem;
+  }
+  
+  /* Hover and keyboard focus */
+  
+  .video-thumbnail-card:hover .video-thumbnail-frame,
+  .video-thumbnail-card:focus-visible .video-thumbnail-frame {
+    box-shadow: 5px 5px 0 var(--secondary);
+  }
+  
+  .video-thumbnail-card:hover .video-thumbnail-cta,
+  .video-thumbnail-card:focus-visible .video-thumbnail-cta {
+    background: #025D68;
+    color: #fff;
+  }
+  
+  .video-thumbnail-card:hover .video-thumbnail-title,
+  .video-thumbnail-card:focus-visible .video-thumbnail-title {
+    color: var(--secondary);
+  }
+  
+  /* Accessibility */
+  
+  @media (prefers-reduced-motion: reduce) {
+    .video-thumbnail-frame,
+    .video-thumbnail-cta,
+    .video-thumbnail-title {
+      transition: none;
+    }
+  }
+
+
+/* ==========================================
+   14. VIDEO SLIDER NAVIGATION
+   ========================================== */
+
+.video-collection-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.video-collection-header h2 {
+  margin: 0;
+}
+
+.video-slider-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.video-slider-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--dark);
+  border-radius: 0;
+  background: transparent;
+  color: var(--dark);
+  cursor: pointer;
+  transition: background 150ms ease,
+              color 150ms ease,
+              box-shadow 150ms ease;
+}
+
+.video-slider-button svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  fill: none;
+}
+
+.video-slider-button:hover:not(:disabled) {
+  background: var(--secondary);
+  border-color: var(--secondary);
+  color: var(--light);
+  box-shadow: 3px 3px 0 var(--dark);
+}
+
+.video-slider-button:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.video-slider-button:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-slider-button {
+    transition: none;
+  }
+
+  .video-slider {
+    scroll-behavior: auto;
+  }
+}
+
+.video-slider-button {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1;
+}

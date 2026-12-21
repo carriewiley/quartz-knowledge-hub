@@ -9,6 +9,8 @@ import spaRouterScript from "../../components/scripts/spa.inline"
 import popoverScript from "../../components/scripts/popover.inline"
 // @ts-ignore
 import prefetchScript from "../../components/scripts/prefetch.inline"
+// @ts-ignore
+import videoSliderScript from "../../components/scripts/videoSlider.inline"
 import baseStyles from "../../styles/base.scss"
 import customStyles from "../../styles/custom.scss"
 import popoverStyle from "../../components/styles/popover.scss"
@@ -288,6 +290,9 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
         prefetchScript,
     )
   }
+
+  // Video collection slider navigation
+componentResources.afterDOMLoaded.push(videoSliderScript)
 
   if (cfg.enableSPA) {
     componentResources.afterDOMLoaded.push(spaRouterScript)
